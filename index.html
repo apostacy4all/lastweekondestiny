@@ -343,7 +343,7 @@ function render(DATA){
       return `<article class="seg t${T}${ncls(s.g)}" id="${s.id}" data-g="${s.g}" style="${hv(s.g)}">
         <span class="stub"></span><span class="dot"></span>
         <div class="card">
-          <a class="thumb" href="${k2}" target="_blank" rel="noopener" aria-label="Watch on ${s.p==='youtube'?'YouTube':'Kick'} from ${fmt(s.va)}"><img src="frames/${DATA.id}/${s.id}.jpg" alt="" loading="lazy" width="320" height="180"><span>${dur(s.eb-s.ea)}</span></a>
+          <a class="thumb" href="${k2}" target="_blank" rel="noopener" aria-label="Watch on ${s.p==='youtube'?'YouTube':'Kick'} from ${fmt(s.va)}"><img src="${s.img||`frames/${DATA.id}/${s.id}.jpg`}" alt="" loading="lazy" width="320" height="180"><span>${dur(s.eb-s.ea)}</span></a>
           <div class="body">
             ${when}${tag}
             <h3>${esc(s.topic)}</h3>
