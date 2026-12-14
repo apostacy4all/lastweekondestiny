@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-07T14:19-07:00",
+ "updated": "2026-12-14T08:32-07:00",
  "weeks": [
+  {
+   "id": "2026-12-07",
+   "label": "Week of Dec 7\u201313, 2026",
+   "range": "7 streams \u00b7 114 topics"
+  },
   {
    "id": "2026-11-30",
    "label": "Week of Dec 1\u20136, 2026",
